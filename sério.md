@@ -1,0 +1,1 @@
+bem eu tenho projetos bem... enteressantes e sou viciado em html! seu quase o iberê do código e por sinal meu vó quer aprender javascript😐
