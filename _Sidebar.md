@@ -1,0 +1,1 @@
+esse é a barra l-a-t-e-r-a-l
